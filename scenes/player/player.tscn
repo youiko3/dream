@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dq38ixp4jle7c"]
+
+[ext_resource type="Script" uid="uid://batu17ve0pjxf" path="res://scripts/player/player.gd" id="1_player"]
+[ext_resource type="Shader" uid="uid://co5rga6dmqpeu" path="res://assets/shaders/toon_post.gdshader" id="3_toon"]
+[ext_resource type="Script" uid="uid://d0k2airq6g87m" path="res://scripts/ui/post_process_quad.gd" id="4_quad"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.0
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_visual"]
+radius = 0.35
+height = 1.0
+
+[sub_resource type="ShaderMaterial" id="ToonPostMaterial"]
+render_priority = 0
+shader = ExtResource("3_toon")
+shader_parameter/contrast = 1.15
+shader_parameter/brightness = 0.02
+shader_parameter/saturation = 1.1
+shader_parameter/band1 = 0.25
+shader_parameter/band2 = 0.5
+shader_parameter/band3 = 0.75
+shader_parameter/outline_thickness = 1.0
+shader_parameter/outline_strength = 1.0
+shader_parameter/depth_edge_threshold = 0.04
+shader_parameter/color_edge_amount = 0.0
+
+[sub_resource type="QuadMesh" id="PostProcessQuad"]
+
+[node name="Player" type="CharacterBody3D" unique_id=603434742]
+collision_layer = 2
+script = ExtResource("1_player")
+gravity = 15.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=825768341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Visual" type="Node3D" parent="." unique_id=1324810261]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Visual" unique_id=538074250]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CapsuleMesh_visual")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1089368135]
+transform = Transform3D(1, 0, 0, 0, 0.990268, -0.139173, 0, 0.139173, 0.990268, 0, 1.1, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=467614584]
+spring_length = 4.0
+margin = 0.1
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=1218117280]
+current = true
+
+[node name="PostProcess" type="MeshInstance3D" parent="CameraPivot/SpringArm3D/Camera3D" unique_id=1989013135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1)
+material_override = SubResource("ToonPostMaterial")
+cast_shadow = 0
+mesh = SubResource("PostProcessQuad")
+script = ExtResource("4_quad")
