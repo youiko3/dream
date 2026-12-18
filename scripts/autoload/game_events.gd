@@ -11,5 +11,9 @@ signal player_respawned(player: Node3D)
 signal health_changed(current: int, max_value: int)
 ## 玩家死亡
 signal player_died
+## 玩家到达了一个存档点
+signal checkpoint_reached(checkpoint: Node3D)
+## 玩家拾取了一个收集物
+signal item_collected(item: Node3D)
 ## 挑战完成
 signal challenge_completed

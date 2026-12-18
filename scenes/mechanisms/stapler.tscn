@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://6ko6tvrk2drs"]
+
+[ext_resource type="Script" uid="uid://3g1bi3ppauxv" path="res://scripts/mechanisms/stapler.gd" id="1_stapler"]
+
+[sub_resource type="StandardMaterial3D" id="BaseMaterial"]
+albedo_color = Color(0.9, 0.92, 0.96, 1)
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="BaseMesh"]
+material = SubResource("BaseMaterial")
+size = Vector3(1.11, 0.566, 2.2)
+
+[sub_resource type="BoxShape3D" id="BaseShape"]
+size = Vector3(1.11, 0.566, 2.2)
+
+[sub_resource type="StandardMaterial3D" id="LidMaterial"]
+albedo_color = Color(0.36, 0.56, 0.95, 1)
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="LidMesh"]
+material = SubResource("LidMaterial")
+size = Vector3(1.11, 0.15, 2.2)
+
+[sub_resource type="BoxShape3D" id="LidShape"]
+size = Vector3(1.11, 0.15, 2.2)
+
+[sub_resource type="BoxShape3D" id="TriggerShape"]
+size = Vector3(1.3, 1.0, 2.4)
+
+[node name="Stapler" type="Node3D" unique_id=1703734957]
+script = ExtResource("1_stapler")
+
+[node name="Base" type="StaticBody3D" parent="." unique_id=2107753477]
+
+[node name="Mesh" type="MeshInstance3D" parent="Base" unique_id=826825031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29579163, -1.1337891)
+mesh = SubResource("BaseMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="Base" unique_id=1659884555]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.29579163, -1.1337891)
+shape = SubResource("BaseShape")
+
+[node name="LidPivot" type="Node3D" parent="." unique_id=1436121306]
+transform = Transform3D(1, 0, 0, 0, 0.906308, -0.422618, 0, 0.422618, 0.906308, 0, 1, 0.7)
+
+[node name="Lid" type="StaticBody3D" parent="LidPivot" unique_id=1025238544]
+collision_mask = 0
+
+[node name="Mesh" type="MeshInstance3D" parent="LidPivot/Lid" unique_id=1509206910]
+transform = Transform3D(1, 0, 0, 0, 0.9999852, 1.4305115e-06, 0, -1.4305115e-06, 0.9999852, 0, -0.7222879, -1.5533297)
+mesh = SubResource("LidMesh")
+
+[node name="Shape" type="CollisionShape3D" parent="LidPivot/Lid" unique_id=398954330]
+transform = Transform3D(1, 0, 0, 0, 0.9999852, 0, 0, 0, 0.9999852, 0, -0.7222879, -1.5533297)
+shape = SubResource("LidShape")
+
+[node name="TriggerArea" type="Area3D" parent="." unique_id=223509756]
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape3D" parent="TriggerArea" unique_id=826013273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, -0.8533)
+shape = SubResource("TriggerShape")

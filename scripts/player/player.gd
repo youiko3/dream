@@ -31,6 +31,14 @@ signal fell
 @export var kill_height: float = -5.0
 ## 落地后再次可操作的延迟（秒）
 @export var respawn_delay: float = 0.3
+## 弹射过程中的空中操控比例（越小落点越稳）
+@export_range(0.0, 1.0) var launch_air_control: float = 0.1
+## 跳跃容错：落地前多久内按下的跳跃仍然有效（秒）
+@export var jump_buffer_time: float = 0.3
+## 离地后多久内仍可起跳（秒）
+@export var coyote_time: float = 0.1
+## 碰到这些名字的物体视为死亡并重生（例如桌面 land）
+@export var deadly_node_names: PackedStringArray = PackedStringArray(["land"])
 ## 模型朝向转身速度
 @export var turn_speed: float = 12.0
 ## 防卡脚：可自动迈上的最大台阶高度（米），小于等于 0 关闭
@@ -70,10 +78,18 @@ var _respawning: bool = false
 var _yaw: float = 0.0
 var _pitch: float = 0.0
 var _was_on_floor: bool = true
+var _initial_spawn_position: Vector3
+var _initial_spawn_yaw: float = 0.0
+var _jump_buffer: float = 0.0
+var _coyote_timer: float = 0.0
+var _initial_spawn: Node3D
+var _launching: bool = false
 var _fall_speed: float = 0.0
 
 
 func _ready() -> void:
+	_initial_spawn_position = global_position
+	_initial_spawn_yaw = _camera_pivot.rotation.y
 	_spawn_position = global_position
 	_yaw = rotation.y
 	_yaw = _camera_pivot.rotation.y
@@ -82,6 +98,8 @@ func _ready() -> void:
 	if capture_mouse_on_start:
 		_capture_mouse()
 	_setup_effects()
+	GameEvents.checkpoint_reached.connect(_on_checkpoint_reached)
+	GameEvents.challenge_completed.connect(_clear_checkpoint)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -120,15 +138,29 @@ func _physics_process(delta: float) -> void:
 	if wish.length_squared() > 1.0:
 		wish = wish.normalized()
 
-	var control := 1.0 if is_on_floor() else air_control
+	var control := 1.0 if is_on_floor() else (launch_air_control if _launching else air_control)
 	var target := wish * move_speed * control
-	var accel := acceleration if is_on_floor() else acceleration * air_control
-	velocity.x = move_toward(velocity.x, target.x, accel * move_speed * delta)
-	velocity.z = move_toward(velocity.z, target.z, accel * move_speed * delta)
+	var accel := acceleration if is_on_floor() else acceleration * control
+	# 弹射过程中如果没有方向输入，保持弹射的水平速度，不做减速（否则会飞不到终点）
+	if _launching and wish.length_squared() < 0.001:
+		pass
+	else:
+		velocity.x = move_toward(velocity.x, target.x, accel * move_speed * delta)
+		velocity.z = move_toward(velocity.z, target.z, accel * move_speed * delta)
 
-	# 单次跳跃：只有在地面上才能起跳
-	if is_on_floor() and Input.is_action_just_pressed("jump"):
+	# 跳跃容错：提前按下的跳跃会记住一小段时间；刚离开地面的一小段时间内也仍可起跳
+	if is_on_floor():
+		_coyote_timer = coyote_time
+	else:
+		_coyote_timer = maxf(_coyote_timer - delta, 0.0)
+	if Input.is_action_just_pressed("jump"):
+		_jump_buffer = jump_buffer_time
+	else:
+		_jump_buffer = maxf(_jump_buffer - delta, 0.0)
+	if _jump_buffer > 0.0 and _coyote_timer > 0.0:
 		velocity.y = jump_speed
+		_jump_buffer = 0.0
+		_coyote_timer = 0.0
 
 	# 防卡脚：被矮台阶挡住时尝试抬脚迈上去
 	if step_height > 0.0 and is_on_floor() and is_on_wall():
@@ -140,6 +172,12 @@ func _physics_process(delta: float) -> void:
 	# 落地判定：上一帧还在空中，这一帧落到地面
 	if is_on_floor() and not _was_on_floor and fall_speed > 0.5:
 		_on_landed(fall_speed)
+	if is_on_floor():
+		if _launching:
+			# 弹射落地后立刻收住大部分水平速度，避免冲过终点平台
+			velocity.x *= 0.15
+			velocity.z *= 0.15
+		_launching = false
 	_was_on_floor = is_on_floor()
 
 	# 模型朝向移动方向
@@ -148,8 +186,8 @@ func _physics_process(delta: float) -> void:
 		var target_yaw := atan2(-horizontal.x, -horizontal.z)
 		_visual.rotation.y = lerp_angle(_visual.rotation.y, target_yaw, turn_speed * delta)
 
-	# 掉出地图
-	if global_position.y < kill_height:
+	# 踩到致命物体（例如桌面）或掉出地图，都视为死亡
+	if _touching_deadly() or global_position.y < kill_height:
 		_on_fell()
 
 
@@ -209,12 +247,20 @@ func launch(up_speed: float) -> void:
 	launched.emit(up_speed)
 
 
+## 由机关调用：按给定的速度向量弹射（水平 + 垂直），弹射期间空中操控降低以保证落点稳定。
+func launch_toward(launch_velocity: Vector3) -> void:
+	if _respawning:
+		return
+	velocity = launch_velocity
+	_launching = true
+	launched.emit(launch_velocity.y)
+
+
 ## 立即回到出生点，清空速度。
 func respawn() -> void:
 	velocity = Vector3.ZERO
 	global_position = _spawn_position
-	_yaw = _spawn_yaw
-	_camera_pivot.rotation = Vector3(0.0, _yaw, 0.0)
+	# 重生时保留玩家当前的镜头方向，避免画面突然转动
 	_visual.rotation = Vector3.ZERO
 	_respawning = false
 	GameEvents.player_respawned.emit(self)
@@ -329,3 +375,23 @@ func _create_landing_dust() -> void:
 	gradient.set_color(1, Color(landing_dust_color.r, landing_dust_color.g, landing_dust_color.b, 0.0))
 	_landing_dust.color_ramp = gradient
 	add_child(_landing_dust)
+
+
+func _touching_deadly() -> bool:
+	if deadly_node_names.is_empty():
+		return false
+	for i in get_slide_collision_count():
+		var collider := get_slide_collision(i).get_collider()
+		if collider and deadly_node_names.has(String(collider.name)):
+			return true
+	return false
+
+
+func _on_checkpoint_reached(checkpoint: Node3D) -> void:
+	set_spawn(checkpoint)
+
+
+func _clear_checkpoint() -> void:
+	# 通关后清空存档状态，重新挑战时从出生点开始
+	_spawn_position = _initial_spawn_position
+	_spawn_yaw = _initial_spawn_yaw
