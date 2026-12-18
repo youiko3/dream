@@ -16,6 +16,9 @@ func _ready() -> void:
 func _on_body_entered(body: Node3D) -> void:
 	if not body is CharacterBody3D:
 		return
+	# 只激活一次：之后再次进入（包括从存档点重生）不再重复触发
+	if _activated:
+		return
 	if activate_sound:
 		var player := AudioStreamPlayer3D.new()
 		player.stream = activate_sound
