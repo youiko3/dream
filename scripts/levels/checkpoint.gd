@@ -2,7 +2,7 @@ extends Area3D
 ## 存档点：玩家进入后，之后的死亡都从这里重生。挂在 Area3D 上，只检测玩家（掩码 2）。
 
 ## 激活存档点的音效（占位）
-@export var activate_sound: AudioStream
+@export var activate_sound: AudioStream = preload("res://UI/音效/检查点激活/sfx_checkpoint_activate_yjy.wav")
 
 var _activated := false
 

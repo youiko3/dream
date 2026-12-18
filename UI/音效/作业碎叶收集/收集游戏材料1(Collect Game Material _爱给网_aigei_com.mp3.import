@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dgy5h7j6c7fay"
+path="res://.godot/imported/收集游戏材料1(Collect Game Material _爱给网_aigei_com.mp3-5d5c01cc351ef5b5e92b860a9b3e1328.mp3str"
+
+[deps]
+
+source_file="res://UI/音效/作业碎叶收集/收集游戏材料1(Collect Game Material _爱给网_aigei_com.mp3"
+dest_files=["res://.godot/imported/收集游戏材料1(Collect Game Material _爱给网_aigei_com.mp3-5d5c01cc351ef5b5e92b860a9b3e1328.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

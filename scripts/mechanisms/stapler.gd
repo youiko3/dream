@@ -32,6 +32,9 @@ var target: Node3D
 ## 弹射的最小向上速度，保证能越过订书机本身
 @export var min_up_speed: float = 4.0
 ## 是否在首次站上时显示教学提示
+## 弹射音效
+@export var launch_sound: AudioStream = preload("res://UI/音效/订书机弹跳/sfx_stapler_bounce.wav")
+## 是否在首次站上时显示教学提示
 @export var show_tutorial: bool = true
 
 enum State { IDLE, CHARGING }
@@ -132,6 +135,7 @@ func _launch() -> void:
 	player.global_position.y += launch_clearance
 	player.launch_toward(velocity)
 	launched.emit(player, power)
+	_play_sound(launch_sound)
 
 	# 上盖回弹
 	if _lid_tween:
@@ -177,3 +181,13 @@ func _on_body_entered(body: Node3D) -> void:
 
 func _on_body_exited(body: Node3D) -> void:
 	_inside.erase(body)
+
+
+func _play_sound(stream: AudioStream) -> void:
+	if stream == null:
+		return
+	var player := AudioStreamPlayer.new()
+	player.stream = stream
+	add_child(player)
+	player.play()
+	get_tree().create_timer(stream.get_length() + 0.1).timeout.connect(player.queue_free)

@@ -4,7 +4,7 @@ extends Area3D
 signal collected(item: Area3D)
 
 ## 收集音效（占位：正式音效到了直接拖到这里）
-@export var collect_sound: AudioStream
+@export var collect_sound: AudioStream = preload("res://UI/音效/星星收集/sfx_collect_star_yjy.wav")
 ## 收集后是否连同同名的模型节点（去掉名称末尾的 _Area）一起释放
 @export var free_visual: bool = true
 ## 拾取时的上浮动画时长（秒），0 表示直接消失

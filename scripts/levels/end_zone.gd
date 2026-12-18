@@ -5,7 +5,7 @@ extends Area3D
 ## 是否只触发一次
 @export var trigger_once: bool = true
 ## 到达终点时的音效（占位：正式音效到了直接拖到这里）
-@export var arrive_sound: AudioStream
+@export var arrive_sound: AudioStream = preload("res://UI/音效/通关/sfx_level_clear_yjy.mp3")
 
 var _triggered := false
 

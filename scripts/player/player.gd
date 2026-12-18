@@ -33,6 +33,10 @@ signal fell
 @export var respawn_delay: float = 0.3
 ## 弹射过程中的空中操控比例（越小落点越稳）
 @export_range(0.0, 1.0) var launch_air_control: float = 0.1
+## 跳跃音效
+@export var jump_sound: AudioStream = preload("res://UI/音效/跳跃/sfx_jump_yjy.mp3")
+## 死亡（掉落或踩到致命物体）音效
+@export var death_sound: AudioStream = preload("res://UI/音效/游戏失败/sfx_game_over_yjy.mp3")
 ## 跳跃容错：落地前多久内按下的跳跃仍然有效（秒）
 @export var jump_buffer_time: float = 0.3
 ## 离地后多久内仍可起跳（秒）
@@ -159,6 +163,7 @@ func _physics_process(delta: float) -> void:
 		_jump_buffer = maxf(_jump_buffer - delta, 0.0)
 	if _jump_buffer > 0.0 and _coyote_timer > 0.0:
 		velocity.y = jump_speed
+		_play_sound(jump_sound)
 		_jump_buffer = 0.0
 		_coyote_timer = 0.0
 
@@ -277,6 +282,7 @@ func _on_fell() -> void:
 		return
 	_respawning = true
 	velocity = Vector3.ZERO
+	_play_sound(death_sound)
 	fell.emit()
 	GameEvents.player_fell.emit(self)
 	get_tree().create_timer(respawn_delay).timeout.connect(respawn)
@@ -395,3 +401,13 @@ func _clear_checkpoint() -> void:
 	# 通关后清空存档状态，重新挑战时从出生点开始
 	_spawn_position = _initial_spawn_position
 	_spawn_yaw = _initial_spawn_yaw
+
+func _play_sound(stream: AudioStream, volume_db: float = 0.0) -> void:
+	if stream == null:
+		return
+	var player := AudioStreamPlayer.new()
+	player.stream = stream
+	player.volume_db = volume_db
+	add_child(player)
+	player.play()
+	get_tree().create_timer(stream.get_length() + 0.1).timeout.connect(player.queue_free)

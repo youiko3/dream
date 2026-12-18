@@ -23,6 +23,10 @@ const VICTORY_TITLE := "通关成功！"
 const VICTORY_BODY := "恭喜你找到了作业碎页！"
 const RESTART_TEXT := "重新挑战"
 
+## 背景音乐
+@export var bgm: AudioStream = preload("res://UI/音效/游戏背景音乐/sfx_bgm_kidding_around_yjy.mp3")
+## 背景音乐音量（分贝）
+@export var bgm_volume_db: float = -12.0
 ## 面板底色
 @export var panel_color: Color = Color(1.0, 0.97, 0.92, 0.96)
 ## 面板描边颜色
@@ -44,6 +48,7 @@ var _current_toast_id := ""
 
 func _ready() -> void:
 	add_to_group("hud")
+	_start_bgm()
 	_layer = CanvasLayer.new()
 	_layer.name = "HUD"
 	_layer.layer = 20
@@ -98,6 +103,19 @@ func show_toast(id: String) -> void:
 	_toast_tween.tween_callback(func() -> void:
 		_toast.visible = false
 		_current_toast_id = "")
+
+
+func _start_bgm() -> void:
+	if bgm == null:
+		return
+	var music := AudioStreamPlayer.new()
+	music.name = "BGM"
+	music.stream = bgm
+	music.volume_db = bgm_volume_db
+	if music.stream is AudioStreamMP3:
+		music.stream.loop = true
+	add_child(music)
+	music.play()
 
 
 ## 立即隐藏当前提示。
