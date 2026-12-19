@@ -1,0 +1,116 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "background": "UI_MainMenu_BG.png",
+  "logo": {
+    "texture": "UI_Logo_Horizontal.png",
+    "position": [
+      408,
+      57
+    ],
+    "size": [
+      1121,
+      510
+    ]
+  },
+  "buttons": [
+    {
+      "name": "Start",
+      "label": "开始游戏",
+      "position": [
+        672,
+        633
+      ],
+      "size": [
+        576,
+        200
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Start_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Start_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Start_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Start_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Start_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Start_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Start_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Start_Disabled_Blank.png"
+      }
+    },
+    {
+      "name": "Continue",
+      "label": "继续游戏",
+      "position": [
+        468,
+        875
+      ],
+      "size": [
+        328,
+        143
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Continue_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Continue_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Continue_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Continue_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Continue_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Continue_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Continue_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Continue_Disabled_Blank.png"
+      }
+    },
+    {
+      "name": "ViewSaves",
+      "label": "查看存档",
+      "position": [
+        796,
+        875
+      ],
+      "size": [
+        328,
+        143
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_ViewSaves_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_ViewSaves_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_ViewSaves_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_ViewSaves_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_ViewSaves_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_ViewSaves_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_ViewSaves_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_ViewSaves_Disabled_Blank.png"
+      }
+    },
+    {
+      "name": "Quit",
+      "label": "退出游戏",
+      "position": [
+        1124,
+        875
+      ],
+      "size": [
+        328,
+        143
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Quit_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Quit_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Quit_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Quit_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Quit_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Quit_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Quit_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Quit_Disabled_Blank.png"
+      }
+    }
+  ]
+}
