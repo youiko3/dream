@@ -1,0 +1,132 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://UI/CollectBar/CollectBar.gd" id="Script"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Glow.png" id="Glow"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Frame.png" id="Frame"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_Icon_PaperScrap_NoBadge.png" id="Paper"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Segment_1.png" id="Segment1"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Segment_2.png" id="Segment2"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Segment_3.png" id="Segment3"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Stars.png" id="Stars"]
+[ext_resource type="Texture2D" path="res://UI/CollectBar/2x/UI_CollectBar_Plus1.png" id="Plus1"]
+
+[sub_resource type="SystemFont" id="Font"]
+font_names = PackedStringArray("Yuanti SC", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC")
+font_weight = 700
+
+[node name="CollectBar" type="Control"]
+custom_minimum_size = Vector2(432, 112)
+offset_right = 432.0
+offset_bottom = 112.0
+mouse_filter = 2
+script = ExtResource("Script")
+
+[node name="Glow" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 0
+offset_top = 0
+offset_right = 432
+offset_bottom = 112
+mouse_filter = 2
+texture = ExtResource("Glow")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Frame" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 0
+offset_top = 0
+offset_right = 432
+offset_bottom = 112
+mouse_filter = 2
+texture = ExtResource("Frame")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Paper" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 22
+offset_top = 19
+offset_right = 94
+offset_bottom = 91
+mouse_filter = 2
+texture = ExtResource("Paper")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Segment1" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 114
+offset_top = 41
+offset_right = 160
+offset_bottom = 67
+mouse_filter = 2
+texture = ExtResource("Segment1")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Segment2" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 161
+offset_top = 41
+offset_right = 207
+offset_bottom = 67
+mouse_filter = 2
+texture = ExtResource("Segment2")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Segment3" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 208
+offset_top = 41
+offset_right = 254
+offset_bottom = 67
+mouse_filter = 2
+texture = ExtResource("Segment3")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Stars" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 0
+offset_top = 0
+offset_right = 432
+offset_bottom = 112
+mouse_filter = 2
+texture = ExtResource("Stars")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Plus1" type="TextureRect" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 115
+offset_top = 110
+offset_right = 317
+offset_bottom = 174
+mouse_filter = 2
+texture = ExtResource("Plus1")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Count" type="Label" parent="."]
+layout_mode = 0
+offset_left = 262.0
+offset_top = 34.0
+offset_right = 398.0
+offset_bottom = 74.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.329, 0.129, 0.435, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 2
+theme_override_fonts/font = SubResource("Font")
+theme_override_font_sizes/font_size = 20
+text = "作业碎页 0/3"
+horizontal_alignment = 1
+vertical_alignment = 1

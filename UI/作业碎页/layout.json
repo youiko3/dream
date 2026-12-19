@@ -1,0 +1,321 @@
+{
+  "canvas": [
+    432,
+    112
+  ],
+  "units": "px @1x",
+  "max": 3,
+  "states": [
+    "UI_CollectBar_Ref.png",
+    "UI_CollectBar_1of3.png",
+    "UI_CollectBar_2of3.png",
+    "UI_CollectBar_Complete.png"
+  ],
+  "layers": [
+    {
+      "file": "UI_CollectBar_Glow.png",
+      "xy": [
+        0,
+        0
+      ],
+      "size": [
+        432,
+        112
+      ],
+      "minCount": 3
+    },
+    {
+      "file": "UI_CollectBar_Frame.png",
+      "xy": [
+        0,
+        0
+      ],
+      "size": [
+        432,
+        112
+      ],
+      "minCount": 0
+    },
+    {
+      "file": "UI_Icon_PaperScrap_NoBadge.png",
+      "xy": [
+        22,
+        19
+      ],
+      "size": [
+        72,
+        72
+      ],
+      "minCount": 0
+    },
+    {
+      "file": "UI_CollectBar_Segment_1.png",
+      "xy": [
+        114,
+        41
+      ],
+      "size": [
+        46,
+        26
+      ],
+      "minCount": 1
+    },
+    {
+      "file": "UI_CollectBar_Segment_2.png",
+      "xy": [
+        161,
+        41
+      ],
+      "size": [
+        46,
+        26
+      ],
+      "minCount": 2
+    },
+    {
+      "file": "UI_CollectBar_Segment_3.png",
+      "xy": [
+        208,
+        41
+      ],
+      "size": [
+        46,
+        26
+      ],
+      "minCount": 3
+    },
+    {
+      "file": "UI_CollectBar_Text_Ref.png",
+      "xy": [
+        262,
+        34
+      ],
+      "size": [
+        136,
+        40
+      ],
+      "minCount": 0
+    },
+    {
+      "file": "UI_CollectBar_Stars.png",
+      "xy": [
+        0,
+        0
+      ],
+      "size": [
+        432,
+        112
+      ],
+      "minCount": 3
+    }
+  ],
+  "label": {
+    "position": [
+      262,
+      34
+    ],
+    "size": [
+      136,
+      40
+    ],
+    "text": "作业碎页 %d/3",
+    "font": "Yuanti SC",
+    "fontSize": 20,
+    "bold": true,
+    "color": "#54216f",
+    "outline": "#ffffff",
+    "outlineSize": 2
+  },
+  "frameParts": {
+    "Panel": [
+      0,
+      0
+    ],
+    "BadgeBase": [
+      10,
+      7
+    ],
+    "Track": [
+      104,
+      32
+    ]
+  },
+  "combinedBadge": [
+    10,
+    7
+  ],
+  "plus1": [
+    115,
+    110
+  ],
+  "sizes": {
+    "UI_CollectBar_Panel": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Panel": [
+      864,
+      224
+    ],
+    "UI_CollectBar_BadgeBase": [
+      96,
+      96
+    ],
+    "2x/UI_CollectBar_BadgeBase": [
+      192,
+      192
+    ],
+    "UI_CollectBar_Track": [
+      160,
+      44
+    ],
+    "2x/UI_CollectBar_Track": [
+      320,
+      88
+    ],
+    "UI_CollectBar_Segment_1": [
+      46,
+      26
+    ],
+    "2x/UI_CollectBar_Segment_1": [
+      92,
+      52
+    ],
+    "UI_CollectBar_Segment_2": [
+      46,
+      26
+    ],
+    "2x/UI_CollectBar_Segment_2": [
+      92,
+      52
+    ],
+    "UI_CollectBar_Segment_3": [
+      46,
+      26
+    ],
+    "2x/UI_CollectBar_Segment_3": [
+      92,
+      52
+    ],
+    "UI_CollectBar_Fill": [
+      160,
+      44
+    ],
+    "2x/UI_CollectBar_Fill": [
+      320,
+      88
+    ],
+    "UI_CollectBar_Frame": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Frame": [
+      864,
+      224
+    ],
+    "UI_CollectBar_Glow": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Glow": [
+      864,
+      224
+    ],
+    "UI_CollectBar_Stars": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Stars": [
+      864,
+      224
+    ],
+    "UI_CollectBar_Text_Ref": [
+      136,
+      40
+    ],
+    "2x/UI_CollectBar_Text_Ref": [
+      272,
+      80
+    ],
+    "UI_CollectBar_Text_1": [
+      136,
+      40
+    ],
+    "2x/UI_CollectBar_Text_1": [
+      272,
+      80
+    ],
+    "UI_CollectBar_Text_2": [
+      136,
+      40
+    ],
+    "2x/UI_CollectBar_Text_2": [
+      272,
+      80
+    ],
+    "UI_CollectBar_Text_3": [
+      136,
+      40
+    ],
+    "2x/UI_CollectBar_Text_3": [
+      272,
+      80
+    ],
+    "UI_CollectBar_Plus1": [
+      202,
+      64
+    ],
+    "2x/UI_CollectBar_Plus1": [
+      404,
+      128
+    ],
+    "UI_Icon_PaperScrap_NoBadge": [
+      72,
+      72
+    ],
+    "2x/UI_Icon_PaperScrap_NoBadge": [
+      144,
+      144
+    ],
+    "UI_Icon_PaperScrap": [
+      96,
+      96
+    ],
+    "2x/UI_Icon_PaperScrap": [
+      192,
+      192
+    ],
+    "UI_CollectBar_Ref": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Ref": [
+      864,
+      224
+    ],
+    "UI_CollectBar_1of3": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_1of3": [
+      864,
+      224
+    ],
+    "UI_CollectBar_2of3": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_2of3": [
+      864,
+      224
+    ],
+    "UI_CollectBar_Complete": [
+      432,
+      112
+    ],
+    "2x/UI_CollectBar_Complete": [
+      864,
+      224
+    ]
+  }
+}
