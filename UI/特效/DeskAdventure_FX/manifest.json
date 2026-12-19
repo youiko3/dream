@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "units": "pixels",
+  "origin": "top-left",
+  "order": "row-major",
+  "alpha": "straight",
+  "effects": [
+    {
+      "id": "StarHit",
+      "title": "攻击命中",
+      "animation": "res://DeskFX/Animations/FX_StarHit.tres",
+      "scene": "res://DeskFX/Scenes/FX_StarHit.tscn",
+      "sheet": "DeskFX/Sheets/FX_StarHit.png",
+      "frame_path": "Frames/StarHit/FX_StarHit_%02d.png",
+      "cell": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        192
+      ],
+      "centered_offset": [
+        0,
+        0
+      ],
+      "frames": 16,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 32,
+      "loop": false,
+      "seconds": 0.5
+    },
+    {
+      "id": "StarCollect",
+      "title": "星星收集",
+      "animation": "res://DeskFX/Animations/FX_StarCollect.tres",
+      "scene": "res://DeskFX/Scenes/FX_StarCollect.tscn",
+      "sheet": "DeskFX/Sheets/FX_StarCollect.png",
+      "frame_path": "Frames/StarCollect/FX_StarCollect_%02d.png",
+      "cell": [
+        320,
+        320
+      ],
+      "anchor": [
+        160,
+        160
+      ],
+      "centered_offset": [
+        0,
+        0
+      ],
+      "frames": 24,
+      "grid": [
+        6,
+        4
+      ],
+      "fps": 30,
+      "loop": false,
+      "seconds": 0.8
+    },
+    {
+      "id": "DustJump",
+      "title": "起跳烟尘",
+      "animation": "res://DeskFX/Animations/FX_DustJump.tres",
+      "scene": "res://DeskFX/Scenes/FX_DustJump.tscn",
+      "sheet": "DeskFX/Sheets/FX_DustJump.png",
+      "frame_path": "Frames/DustJump/FX_DustJump_%02d.png",
+      "cell": [
+        384,
+        256
+      ],
+      "anchor": [
+        192,
+        202
+      ],
+      "centered_offset": [
+        0,
+        -74
+      ],
+      "frames": 16,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 32,
+      "loop": false,
+      "seconds": 0.5
+    },
+    {
+      "id": "DustLand",
+      "title": "落地烟尘",
+      "animation": "res://DeskFX/Animations/FX_DustLand.tres",
+      "scene": "res://DeskFX/Scenes/FX_DustLand.tscn",
+      "sheet": "DeskFX/Sheets/FX_DustLand.png",
+      "frame_path": "Frames/DustLand/FX_DustLand_%02d.png",
+      "cell": [
+        512,
+        256
+      ],
+      "anchor": [
+        256,
+        191
+      ],
+      "centered_offset": [
+        0,
+        -63
+      ],
+      "frames": 16,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 32,
+      "loop": false,
+      "seconds": 0.5
+    },
+    {
+      "id": "SpeedLines",
+      "title": "冲撞速度线",
+      "animation": "res://DeskFX/Animations/FX_SpeedLines.tres",
+      "scene": "res://DeskFX/Scenes/FX_SpeedLines.tscn",
+      "sheet": "DeskFX/Sheets/FX_SpeedLines.png",
+      "frame_path": "Frames/SpeedLines/FX_SpeedLines_%02d.png",
+      "cell": [
+        512,
+        256
+      ],
+      "anchor": [
+        256,
+        128
+      ],
+      "centered_offset": [
+        0,
+        0
+      ],
+      "frames": 16,
+      "grid": [
+        4,
+        4
+      ],
+      "fps": 32,
+      "loop": true,
+      "seconds": 0.5
+    },
+    {
+      "id": "DashTrail",
+      "title": "冲撞拖尾",
+      "animation": "res://DeskFX/Animations/FX_DashTrail.tres",
+      "scene": "res://DeskFX/Scenes/FX_DashTrail.tscn",
+      "sheet": "DeskFX/Sheets/FX_DashTrail.png",
+      "frame_path": "Frames/DashTrail/FX_DashTrail_%02d.png",
+      "cell": [
+        512,
+        256
+      ],
+      "anchor": [
+        472,
+        128
+      ],
+      "centered_offset": [
+        -216,
+        0
+      ],
+      "frames": 24,
+      "grid": [
+        4,
+        6
+      ],
+      "fps": 30,
+      "loop": true,
+      "seconds": 0.8
+    },
+    {
+      "id": "PageReward",
+      "title": "碎页奖励",
+      "animation": "res://DeskFX/Animations/FX_PageReward.tres",
+      "scene": "res://DeskFX/Scenes/FX_PageReward.tscn",
+      "sheet": "DeskFX/Sheets/FX_PageReward.png",
+      "frame_path": "Frames/PageReward/FX_PageReward_%02d.png",
+      "cell": [
+        384,
+        384
+      ],
+      "anchor": [
+        192,
+        192
+      ],
+      "centered_offset": [
+        0,
+        0
+      ],
+      "frames": 25,
+      "grid": [
+        5,
+        5
+      ],
+      "fps": 25,
+      "loop": false,
+      "seconds": 1
+    },
+    {
+      "id": "CheckpointOn",
+      "title": "检查点激活",
+      "animation": "res://DeskFX/Animations/FX_CheckpointOn.tres",
+      "scene": "res://DeskFX/Scenes/FX_CheckpointOn.tscn",
+      "sheet": "DeskFX/Sheets/FX_CheckpointOn.png",
+      "frame_path": "Frames/CheckpointOn/FX_CheckpointOn_%02d.png",
+      "cell": [
+        480,
+        320
+      ],
+      "anchor": [
+        240,
+        236
+      ],
+      "centered_offset": [
+        0,
+        -76
+      ],
+      "frames": 24,
+      "grid": [
+        4,
+        6
+      ],
+      "fps": 24,
+      "loop": false,
+      "seconds": 1
+    },
+    {
+      "id": "CheckpointLoop",
+      "title": "检查点常亮",
+      "animation": "res://DeskFX/Animations/FX_CheckpointLoop.tres",
+      "scene": "res://DeskFX/Scenes/FX_CheckpointLoop.tscn",
+      "sheet": "DeskFX/Sheets/FX_CheckpointLoop.png",
+      "frame_path": "Frames/CheckpointLoop/FX_CheckpointLoop_%02d.png",
+      "cell": [
+        480,
+        320
+      ],
+      "anchor": [
+        240,
+        236
+      ],
+      "centered_offset": [
+        0,
+        -76
+      ],
+      "frames": 24,
+      "grid": [
+        4,
+        6
+      ],
+      "fps": 16,
+      "loop": true,
+      "seconds": 1.5
+    }
+  ],
+  "particles": [
+    "DeskFX/Particles/FX_Star_Gold.png",
+    "DeskFX/Particles/FX_Star_Pink.png",
+    "DeskFX/Particles/FX_Star_Lilac.png",
+    "DeskFX/Particles/FX_Star_Shine.png",
+    "DeskFX/Particles/FX_GoldShine.png",
+    "DeskFX/Particles/FX_Puff.png",
+    "DeskFX/Particles/FX_Puff_Small.png",
+    "DeskFX/Particles/FX_SoftGlow.png",
+    "DeskFX/Particles/FX_CandyDot.png",
+    "DeskFX/Particles/FX_SpeedLine.png",
+    "DeskFX/Particles/FX_Ring.png",
+    "DeskFX/Particles/FX_Orbit.png"
+  ]
+}

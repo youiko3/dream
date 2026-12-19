@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="SpriteFrames" path="res://DeskFX/Animations/FX_CheckpointLoop.tres" id="1_frames"]
+
+[node name="FX_CheckpointLoop" type="AnimatedSprite2D"]
+sprite_frames = ExtResource("1_frames")
+animation = &"default"
+autoplay = "default"
+centered = false
+offset = Vector2(-240, -236)

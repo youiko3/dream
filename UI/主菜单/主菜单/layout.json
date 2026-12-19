@@ -1,0 +1,158 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "background": "UI_MainMenu_BG.png",
+  "logo": {
+    "texture": "UI_Logo_Horizontal.png",
+    "position": [
+      458,
+      42
+    ],
+    "size": [
+      1011,
+      460
+    ]
+  },
+  "buttons": [
+    {
+      "name": "Start",
+      "label": "开始游戏",
+      "position": [
+        732,
+        530
+      ],
+      "size": [
+        456,
+        160
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Start_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Start_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Start_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Start_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Start_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Start_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Start_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Start_Disabled_Blank.png"
+      },
+      "action": "start_requested",
+      "hitInset": [
+        26,
+        20
+      ]
+    },
+    {
+      "name": "Continue",
+      "label": "继续游戏",
+      "position": [
+        732,
+        695
+      ],
+      "size": [
+        456,
+        160
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Continue_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Continue_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Continue_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Continue_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Continue_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Continue_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Continue_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Continue_Disabled_Blank.png"
+      },
+      "action": "open_save_dialog",
+      "hitInset": [
+        26,
+        20
+      ]
+    },
+    {
+      "name": "Quit",
+      "label": "退出游戏",
+      "position": [
+        732,
+        860
+      ],
+      "size": [
+        456,
+        160
+      ],
+      "textures": {
+        "Normal": "Buttons/UI_MainMenu_Quit_Normal.png",
+        "Hover": "Buttons/UI_MainMenu_Quit_Hover.png",
+        "Pressed": "Buttons/UI_MainMenu_Quit_Pressed.png",
+        "Disabled": "Buttons/UI_MainMenu_Quit_Disabled.png"
+      },
+      "blank": {
+        "Normal": "Blank/UI_MainMenu_Quit_Normal_Blank.png",
+        "Hover": "Blank/UI_MainMenu_Quit_Hover_Blank.png",
+        "Pressed": "Blank/UI_MainMenu_Quit_Pressed_Blank.png",
+        "Disabled": "Blank/UI_MainMenu_Quit_Disabled_Blank.png"
+      },
+      "action": "quit_requested",
+      "hitInset": [
+        26,
+        20
+      ]
+    }
+  ],
+  "saveDialog": {
+    "visible": false,
+    "openBy": "Continue",
+    "shade": "#30164491",
+    "position": [
+      496,
+      180
+    ],
+    "size": [
+      928,
+      720
+    ],
+    "texture": "SaveDialog/Panel.png",
+    "close": {
+      "position": [
+        780,
+        46
+      ],
+      "size": [
+        104,
+        104
+      ],
+      "texture": "SaveDialog/Close.png"
+    },
+    "slots": {
+      "position": [
+        94,
+        164
+      ],
+      "size": [
+        740,
+        148
+      ],
+      "stepY": 154,
+      "count": 3,
+      "textures": {
+        "Normal": "SaveDialog/Slot_Normal.png",
+        "Hover": "SaveDialog/Slot_Hover.png",
+        "Pressed": "SaveDialog/Slot_Pressed.png",
+        "Disabled": "SaveDialog/Slot_Disabled.png"
+      }
+    }
+  },
+  "buttonFont": {
+    "family": "Yuanti SC",
+    "weight": 400,
+    "size": 50,
+    "color": "#522969",
+    "disabled": "#a292b4",
+    "strokeEm": 0.02484
+  }
+}
