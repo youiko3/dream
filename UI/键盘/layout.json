@@ -1,0 +1,227 @@
+{
+  "pixel_sizes": {
+    "PNG_128/UI_Icon_MouseLeft.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Icon_MouseMove.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_A.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_D.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_E.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_Empty.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_Esc.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_S.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_Space.png": [
+      384,
+      128
+    ],
+    "PNG_128/UI_Key_Space_Empty.png": [
+      384,
+      128
+    ],
+    "PNG_128/UI_Key_W.png": [
+      128,
+      128
+    ],
+    "PNG_128/UI_Key_WASD.png": [
+      384,
+      256
+    ],
+    "PNG_256/UI_Icon_MouseLeft.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Icon_MouseMove.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_A.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_D.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_E.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_Empty.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_Esc.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_S.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_Space.png": [
+      768,
+      256
+    ],
+    "PNG_256/UI_Key_Space_Empty.png": [
+      768,
+      256
+    ],
+    "PNG_256/UI_Key_W.png": [
+      256,
+      256
+    ],
+    "PNG_256/UI_Key_WASD.png": [
+      768,
+      512
+    ],
+    "PNG_64/UI_Icon_MouseLeft.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Icon_MouseMove.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_A.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_D.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_E.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_Empty.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_Esc.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_S.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_Space.png": [
+      192,
+      64
+    ],
+    "PNG_64/UI_Key_Space_Empty.png": [
+      192,
+      64
+    ],
+    "PNG_64/UI_Key_W.png": [
+      64,
+      64
+    ],
+    "PNG_64/UI_Key_WASD.png": [
+      192,
+      128
+    ],
+    "Prompts/UI_Controls_Guide.png": [
+      1920,
+      1080
+    ],
+    "Prompts/UI_Controls_Guide_NoText.png": [
+      1920,
+      1080
+    ],
+    "Prompts/UI_Prompt_Controls_Empty.png": [
+      1536,
+      200
+    ],
+    "Prompts/UI_Prompt_Controls_NoText.png": [
+      1536,
+      200
+    ],
+    "Prompts/UI_Prompt_Controls_Ref.png": [
+      1536,
+      200
+    ],
+    "Source/UI_Key_Empty_AI.png": [
+      1254,
+      1254
+    ]
+  },
+  "anchor": "center",
+  "key_128": {
+    "Empty": [
+      64,
+      56
+    ],
+    "Space_Empty": [
+      192,
+      57
+    ]
+  },
+  "UI_Prompt_Controls_NoText": {
+    "移动 / 视角": [
+      649,
+      96
+    ],
+    "跳跃": [
+      1096,
+      96
+    ],
+    "蓄力弹射": [
+      1367,
+      96
+    ]
+  },
+  "UI_Controls_Guide_NoText": {
+    "操作说明": [
+      960,
+      191
+    ],
+    "移动": [
+      520,
+      537
+    ],
+    "调整视角": [
+      960,
+      537
+    ],
+    "跳跃": [
+      1400,
+      537
+    ],
+    "订书机蓄力弹射": [
+      520,
+      834
+    ],
+    "点击确认": [
+      960,
+      834
+    ],
+    "关闭 / 返回": [
+      1400,
+      834
+    ]
+  }
+}

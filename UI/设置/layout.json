@@ -1,0 +1,554 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "pixel_sizes": {
+    "01_References/UI_Settings_Art_Concept.png": [
+      1672,
+      941
+    ],
+    "01_References/UI_Settings_Overview_Accessibility.png": [
+      1920,
+      1080
+    ],
+    "01_References/UI_Settings_Overview_Control.png": [
+      1920,
+      1080
+    ],
+    "01_References/UI_Settings_Overview_Display.png": [
+      1920,
+      1080
+    ],
+    "01_References/UI_Settings_Overview_Ref.png": [
+      1920,
+      1080
+    ],
+    "01_References/UI_Settings_States.png": [
+      1340,
+      990
+    ],
+    "02_Components/UI_Control_Dropdown.png": [
+      568,
+      98
+    ],
+    "02_Components/UI_Control_Segment.png": [
+      568,
+      98
+    ],
+    "02_Components/UI_Control_Slider.png": [
+      568,
+      80
+    ],
+    "02_Components/UI_Control_Slider_Disabled.png": [
+      568,
+      80
+    ],
+    "02_Components/UI_Control_Switch.png": [
+      308,
+      84
+    ],
+    "02_Components/UI_Control_Switch_Off.png": [
+      144,
+      84
+    ],
+    "02_Components/UI_Control_Switch_On.png": [
+      144,
+      84
+    ],
+    "02_Components/UI_Settings_Accessibility.png": [
+      1014,
+      528
+    ],
+    "02_Components/UI_Settings_Audio.png": [
+      1014,
+      528
+    ],
+    "02_Components/UI_Settings_Btn_Back_Disabled.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Back_Hover.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Back_Normal.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Back_Pressed.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Close_Disabled.png": [
+      44,
+      44
+    ],
+    "02_Components/UI_Settings_Btn_Close_Hover.png": [
+      44,
+      44
+    ],
+    "02_Components/UI_Settings_Btn_Close_Normal.png": [
+      44,
+      44
+    ],
+    "02_Components/UI_Settings_Btn_Close_Pressed.png": [
+      44,
+      44
+    ],
+    "02_Components/UI_Settings_Btn_Default_Disabled.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Default_Hover.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Default_Normal.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_Default_Pressed.png": [
+      388,
+      136
+    ],
+    "02_Components/UI_Settings_Btn_View.png": [
+      228,
+      98
+    ],
+    "02_Components/UI_Settings_Control.png": [
+      1014,
+      528
+    ],
+    "02_Components/UI_Settings_Display.png": [
+      1014,
+      528
+    ],
+    "02_Components/UI_Settings_Panel_Empty.png": [
+      1920,
+      1080
+    ],
+    "02_Components/UI_Settings_Tab_Accessibility_Normal.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Accessibility_Selected.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Audio_Normal.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Audio_Selected.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Control_Normal.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Control_Selected.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Display_Normal.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tab_Display_Selected.png": [
+      348,
+      128
+    ],
+    "02_Components/UI_Settings_Tabs.png": [
+      348,
+      500
+    ],
+    "02_Components/UI_Settings_Tabs_Accessibility.png": [
+      348,
+      500
+    ],
+    "02_Components/UI_Settings_Tabs_Control.png": [
+      348,
+      500
+    ],
+    "02_Components/UI_Settings_Tabs_Display.png": [
+      348,
+      500
+    ],
+    "03_Godot/UI_Control_Segment_2_1.png": [
+      568,
+      98
+    ],
+    "03_Godot/UI_Control_Segment_2_2.png": [
+      568,
+      98
+    ],
+    "03_Godot/UI_Control_Segment_3_1.png": [
+      568,
+      98
+    ],
+    "03_Godot/UI_Control_Segment_3_2.png": [
+      568,
+      98
+    ],
+    "03_Godot/UI_Control_Segment_3_3.png": [
+      568,
+      98
+    ],
+    "03_Godot/UI_Control_Slider_Fill.png": [
+      548,
+      28
+    ],
+    "03_Godot/UI_Control_Slider_Fill_Disabled.png": [
+      548,
+      28
+    ],
+    "03_Godot/UI_Control_Slider_Knob.png": [
+      80,
+      80
+    ],
+    "03_Godot/UI_Control_Slider_Knob_Disabled.png": [
+      80,
+      80
+    ],
+    "03_Godot/UI_Control_Slider_Track.png": [
+      568,
+      52
+    ],
+    "03_Godot/UI_Control_Slider_Track_Disabled.png": [
+      568,
+      52
+    ],
+    "03_Godot/UI_Settings_Btn_Back_Disabled.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Back_Hover.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Back_Normal.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Back_Pressed.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Close_Disabled@2x.png": [
+      88,
+      88
+    ],
+    "03_Godot/UI_Settings_Btn_Close_Hover@2x.png": [
+      88,
+      88
+    ],
+    "03_Godot/UI_Settings_Btn_Close_Normal@2x.png": [
+      88,
+      88
+    ],
+    "03_Godot/UI_Settings_Btn_Close_Pressed@2x.png": [
+      88,
+      88
+    ],
+    "03_Godot/UI_Settings_Btn_Default_Disabled.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Default_Hover.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Default_Normal.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_Default_Pressed.png": [
+      388,
+      136
+    ],
+    "03_Godot/UI_Settings_Btn_View.png": [
+      228,
+      98
+    ],
+    "03_Godot/UI_Settings_Content.png": [
+      1014,
+      528
+    ],
+    "03_Godot/UI_Settings_Content_3Rows.png": [
+      1014,
+      528
+    ],
+    "03_Godot/UI_Settings_Content_4Rows.png": [
+      1014,
+      528
+    ],
+    "03_Godot/UI_Settings_Decor.png": [
+      1920,
+      1080
+    ],
+    "03_Godot/UI_Settings_Decor_BottomRight.png": [
+      250,
+      242
+    ],
+    "03_Godot/UI_Settings_Decor_Header.png": [
+      610,
+      220
+    ],
+    "03_Godot/UI_Settings_Decor_TopLeft.png": [
+      250,
+      242
+    ],
+    "03_Godot/UI_Settings_Panel_9Slice.png": [
+      1580,
+      1020
+    ],
+    "03_Godot/UI_Settings_Tab_Normal.png": [
+      348,
+      128
+    ],
+    "03_Godot/UI_Settings_Tab_Selected.png": [
+      348,
+      128
+    ],
+    "03_Godot/UI_Settings_Title.png": [
+      260,
+      144
+    ]
+  },
+  "stacks": {
+    "Audio": [
+      {
+        "png": "02_Components/UI_Settings_Panel_Empty.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Decor.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Title.png",
+        "x": 830,
+        "y": 125
+      },
+      {
+        "png": "03_Godot/UI_Settings_Btn_Close_Normal@2x.png",
+        "x": 1557,
+        "y": 141
+      },
+      {
+        "png": "02_Components/UI_Settings_Tabs.png",
+        "x": 274,
+        "y": 285
+      },
+      {
+        "png": "02_Components/UI_Settings_Audio.png",
+        "x": 628,
+        "y": 268
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Default_Normal.png",
+        "x": 561,
+        "y": 811
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Back_Normal.png",
+        "x": 971,
+        "y": 811
+      }
+    ],
+    "Display": [
+      {
+        "png": "02_Components/UI_Settings_Panel_Empty.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Decor.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Title.png",
+        "x": 830,
+        "y": 125
+      },
+      {
+        "png": "03_Godot/UI_Settings_Btn_Close_Normal@2x.png",
+        "x": 1557,
+        "y": 141
+      },
+      {
+        "png": "02_Components/UI_Settings_Tabs_Display.png",
+        "x": 274,
+        "y": 285
+      },
+      {
+        "png": "02_Components/UI_Settings_Display.png",
+        "x": 628,
+        "y": 268
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Default_Normal.png",
+        "x": 561,
+        "y": 811
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Back_Normal.png",
+        "x": 971,
+        "y": 811
+      }
+    ],
+    "Control": [
+      {
+        "png": "02_Components/UI_Settings_Panel_Empty.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Decor.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Title.png",
+        "x": 830,
+        "y": 125
+      },
+      {
+        "png": "03_Godot/UI_Settings_Btn_Close_Normal@2x.png",
+        "x": 1557,
+        "y": 141
+      },
+      {
+        "png": "02_Components/UI_Settings_Tabs_Control.png",
+        "x": 274,
+        "y": 285
+      },
+      {
+        "png": "02_Components/UI_Settings_Control.png",
+        "x": 628,
+        "y": 268
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Default_Normal.png",
+        "x": 561,
+        "y": 811
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Back_Normal.png",
+        "x": 971,
+        "y": 811
+      }
+    ],
+    "Accessibility": [
+      {
+        "png": "02_Components/UI_Settings_Panel_Empty.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Decor.png",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "png": "03_Godot/UI_Settings_Title.png",
+        "x": 830,
+        "y": 125
+      },
+      {
+        "png": "03_Godot/UI_Settings_Btn_Close_Normal@2x.png",
+        "x": 1557,
+        "y": 141
+      },
+      {
+        "png": "02_Components/UI_Settings_Tabs_Accessibility.png",
+        "x": 274,
+        "y": 285
+      },
+      {
+        "png": "02_Components/UI_Settings_Accessibility.png",
+        "x": 628,
+        "y": 268
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Default_Normal.png",
+        "x": 561,
+        "y": 811
+      },
+      {
+        "png": "02_Components/UI_Settings_Btn_Back_Normal.png",
+        "x": 971,
+        "y": 811
+      }
+    ]
+  },
+  "patch": {
+    "png": "03_Godot/UI_Settings_Panel_9Slice.png",
+    "x": 170,
+    "y": 30,
+    "left": 180,
+    "right": 180,
+    "top": 180,
+    "bottom": 180
+  },
+  "text": {
+    "title": "设置",
+    "tabs": [
+      "音频",
+      "画面",
+      "操作",
+      "辅助"
+    ],
+    "buttons": [
+      "恢复默认",
+      "返回"
+    ],
+    "Audio": [
+      "总音量",
+      "背景音乐",
+      "音效",
+      "人声"
+    ],
+    "Display": [
+      "窗口模式",
+      "分辨率",
+      "画质",
+      "垂直同步"
+    ],
+    "Control": [
+      "鼠标灵敏度",
+      "操作说明",
+      "反转Y轴"
+    ],
+    "Accessibility": [
+      "字号大小"
+    ],
+    "choices": [
+      [
+        "全屏",
+        "窗口"
+      ],
+      [
+        "1920×1080"
+      ],
+      [
+        "低",
+        "中",
+        "高"
+      ],
+      [
+        "查看"
+      ],
+      [
+        "小",
+        "中",
+        "大"
+      ]
+    ]
+  }
+}
